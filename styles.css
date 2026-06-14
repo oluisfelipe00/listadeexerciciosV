@@ -1,0 +1,63 @@
+body{
+    background:#ff0000;
+}
+
+.login-container{
+    max-width:500px;
+    margin-top:100px;
+}
+
+.topo{
+    background:#c300ff;
+    color:rgb(255, 0, 0);
+    padding:10px;
+    margin-bottom:20px;
+}
+
+.topo a{
+    color:rgb(255, 0, 0);
+    text-decoration:none;
+}
+
+.novo-post{
+    display:flex;
+    gap:20px;
+    background:rgb(255, 0, 0);
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.novo-post img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+}
+
+.post{
+    display:flex;
+    gap:20px;
+    background:rgb(248, 0, 0);
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.post img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+}
+
+textarea{
+    min-height:120px;
+}
+
+@media(max-width:768px){
+
+.novo-post,
+.post{
+    flex-direction:column;
+}
+
+}
